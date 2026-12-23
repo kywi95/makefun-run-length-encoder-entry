@@ -6,4 +6,4 @@
 
 Entry for the make.fun bounty [Fastest Run-Length Encoder](https://make.fun/bounty/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58).
 
-`main.py` reads `/input/run-length.in` and writes `/output/run-length.out`.
+`main.py` reads `/input/<id>.in` and writes `/output/<id>.out`.
