@@ -1,15 +1,9 @@
-import os
+import os, re
+
+RUN = re.compile(r"(.)\1*")
 
 def encode(line):
-    out = []
-    run = 1
-    for i in range(1, len(line) + 1):
-        if i < len(line) and line[i] == line[i - 1]:
-            run += 1
-        else:
-            out.append(f"{line[i - 1]}{run}")
-            run = 1
-    return "".join(out)
+    return "".join(f"{m.group(1)}{len(m.group(0))}" for m in RUN.finditer(line))
 
 with open("/input/run-length.in") as f:
     lines = f.read().splitlines()
